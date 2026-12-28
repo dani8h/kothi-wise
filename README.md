@@ -1,6 +1,7 @@
 # Kothi-Wise
 
-Count your damn days splitwise
+Count your damn days splitwise.
+
 under `/api`, and everything persists to a local SQLite file.
 
 ## What it does
