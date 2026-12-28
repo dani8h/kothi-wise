@@ -1,7 +1,6 @@
 # Kothi-Wise
 
-A Splitwise-style shared expense tracker. Frontend and backend are one Next.js
-app: pages are React Server Components, the backend is Next route handlers
+Count your damn days splitwise
 under `/api`, and everything persists to a local SQLite file.
 
 ## What it does
